@@ -1,0 +1,66 @@
+{
+  "architecture": "ResidualLandmarkMLP",
+  "totalFloats": 251949,
+  "tensors": {
+    "W0": {
+      "offsetFloats": 0,
+      "length": 75648,
+      "shape": [
+        384,
+        197
+      ]
+    },
+    "B0": {
+      "offsetFloats": 75648,
+      "length": 384,
+      "shape": [
+        384
+      ]
+    },
+    "W1": {
+      "offsetFloats": 76032,
+      "length": 98304,
+      "shape": [
+        256,
+        384
+      ]
+    },
+    "B1": {
+      "offsetFloats": 174336,
+      "length": 256,
+      "shape": [
+        256
+      ]
+    },
+    "W2": {
+      "offsetFloats": 174592,
+      "length": 65536,
+      "shape": [
+        256,
+        256
+      ]
+    },
+    "B2": {
+      "offsetFloats": 240128,
+      "length": 256,
+      "shape": [
+        256
+      ]
+    },
+    "W3": {
+      "offsetFloats": 240384,
+      "length": 11520,
+      "shape": [
+        45,
+        256
+      ]
+    },
+    "B3": {
+      "offsetFloats": 251904,
+      "length": 45,
+      "shape": [
+        45
+      ]
+    }
+  }
+}

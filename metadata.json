@@ -1,0 +1,6 @@
+{
+  "name": "SignSence WebGPU",
+  "description": "Riconoscimento in tempo reale di 45 gesti della mano con modelli convertiti in WebGPU (Residual Landmark MLP + MobileNetV2 CNN) e MediaPipe HandLandmarker.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
